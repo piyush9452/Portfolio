@@ -4,22 +4,22 @@ export const stack = [
   {
     title: 'Frontend',
     note: 'Responsive interfaces that stay maintainable.',
-    items: ['React', 'Next.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap'],
+    items: ['React', 'Next.js (App Router)', 'TypeScript', 'JavaScript (ES6+)', 'TanStack Query', 'Axios', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap'],
   },
   {
     title: 'Backend',
     note: 'APIs and business logic behind the product.',
-    items: ['Node.js', 'Express.js', 'REST APIs', 'Socket.IO', 'Python'],
+    items: ['Node.js', 'Express.js', 'REST APIs', 'Socket.IO', 'Zod', 'Python'],
   },
   {
     title: 'Database',
     note: 'Schemas designed for the way data is used.',
-    items: ['MongoDB', 'Mongoose', 'MySQL', 'PostgreSQL', 'SQL'],
+    items: ['MongoDB', 'Mongoose', 'PostgreSQL', 'Prisma', 'MySQL', 'SQL'],
   },
   {
     title: 'Auth & Security',
     note: 'Keeping the right people in and data safe.',
-    items: ['JWT authentication', 'Google OAuth', 'Role-based access', 'bcrypt', 'Rate limiting'],
+    items: ['JWT authentication', 'Google OAuth', 'Auth.js', 'Role-based access', 'bcrypt', 'Rate limiting'],
   },
   {
     title: 'Deployment & Tools',
@@ -36,7 +36,7 @@ export const stack = [
 export const services = [
   {
     title: 'Full-Stack Web Applications',
-    body: 'MERN applications from data model to deployed UI — dashboards, APIs and SaaS-style products.',
+    body: 'MERN and Next.js applications from data model to deployed UI — dashboards, APIs and SaaS-style products.',
   },
   {
     title: 'Business Software',

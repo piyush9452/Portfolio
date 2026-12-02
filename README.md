@@ -1,6 +1,6 @@
 # Piyush Kumar — Portfolio
 
-Personal portfolio of Piyush Kumar, Full-Stack Developer (MERN · Business Software · Web).
+Personal portfolio of Piyush Kumar, Full-Stack Developer (MERN · Next.js · Business Software).
 Built with React 19, Vite and Tailwind CSS v4.
 
 ## Getting started

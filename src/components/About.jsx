@@ -1,18 +1,18 @@
 import portraitWebp from '../assets/piyush-portrait.webp';
 import portraitJpg from '../assets/piyush-portrait.jpg';
 import { awards } from '../data/achievements';
-import { experience } from '../data/experience';
+import { experience, latestRole } from '../data/experience';
 import { projects } from '../data/projects';
 import { services } from '../data/skills';
 import { site } from '../data/site';
 import { Container, Reveal, SectionHeader } from './ui';
 
-const current = experience.find((e) => e.current);
+const remoteRoles = experience.length;
 
 // Facts only — each one is derived from data shown elsewhere on the page.
 const facts = [
-  { k: 'Role', v: `${current.role}, ${current.company}` },
-  { k: 'Focus', v: 'MERN stack · business applications' },
+  { k: latestRole.current ? 'Role' : 'Latest role', v: `${latestRole.role}, ${latestRole.company}` },
+  { k: 'Focus', v: `MERN · Next.js · TypeScript · ${remoteRoles} remote roles` },
   { k: 'Shipped', v: `${projects.length} featured projects, all live on the web` },
   { k: 'Recognition', v: `${awards.length} company awards from SIMTRAK` },
 ];
@@ -57,14 +57,18 @@ const About = () => (
             </p>
             <p>
               Most of my work is on the MERN stack — React on the front end, Node.js and Express behind REST APIs, and
-              MongoDB schemas designed around how the data is actually used. I care about the unglamorous parts that
-              make software dependable: authentication and role-based access, stock that stays in step with every sale, and
-              clean cloud deployments.
+              MongoDB schemas designed around how the data is actually used — and, more and more, Next.js and TypeScript
+              with PostgreSQL and Prisma. I care about the unglamorous parts that make software dependable:
+              authentication and role-based access, stock that stays in step with every sale, and clean cloud
+              deployments.
             </p>
             <p>
-              At Adore Simtrak I’m a web developer and team manager: I build features end to end, and I assign tasks,
-              review code and make sure the team delivers on time. Lately I’ve been exploring AI integration and
-              AI-assisted development — using AI APIs and automation where they genuinely save people time.
+              Most recently I was a frontend / full-stack engineer at OmniMarketX, a Malaysia-based social
+              prediction-market startup, building Next.js and TypeScript features like the activity feed, groups and
+              leaderboards. Before that, at SIMTRAK, I was a web development trainee and team manager: I built
+              features end to end, and I assigned tasks, mentored teammates, reviewed code and kept delivery on track.
+              I also integrate AI where it genuinely saves people time — Gemini-powered resume parsing, job matching and
+              chat in Job1 Portal.
             </p>
             <p>
               I’m studying Computer Science at Medicaps University (2024–2028) and I’m open to internships, freelance

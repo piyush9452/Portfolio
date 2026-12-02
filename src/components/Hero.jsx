@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { ArrowDown, ArrowUpRight, Mail } from 'lucide-react';
 import { site } from '../data/site';
-import { experience } from '../data/experience';
+import { latestRole } from '../data/experience';
 import { hasFinePointer, prefersReducedMotion, useMagnetic } from '../hooks/useMotion';
 import { Container, GithubIcon, LinkedinIcon, StatusPill } from './ui';
 import { buttonStyles } from '../lib/styles';
@@ -15,7 +15,6 @@ const socials = [
 const Hero = () => {
   const glow = useRef(null);
   const primary = useMagnetic(0.2);
-  const current = experience.find((e) => e.current);
 
   // Soft accent light that trails the cursor (desktop only).
   useEffect(() => {
@@ -63,7 +62,7 @@ const Hero = () => {
         </h1>
 
         <p className="rise mt-8 max-w-xl text-lg leading-relaxed text-dim sm:text-xl" style={step(2)}>
-          I build modern web applications, business software and digital experiences with the MERN stack — focused on
+          I build modern web applications, business software and digital experiences with the MERN stack, Next.js and TypeScript — focused on
           usability, performance and real-world impact.
         </p>
 
@@ -102,7 +101,7 @@ const Hero = () => {
           style={step(4)}
         >
           {[
-            ['Currently', `${current.role} · ${current.company}`],
+            [latestRole.current ? 'Currently' : 'Most recently', `${latestRole.role} · ${latestRole.company}`],
             ['Studying', `B.Tech CSE · Medicaps University · 2024–28`],
             ['Based in', site.location],
           ].map(([k, v]) => (
